@@ -102,4 +102,7 @@ const PERFORMANCES_FFN = [
   { nageur: "luka", date: "2026-11-15", epreuve: "100 4 Nages", temps: "1:30.93", points: 402, bassin: 25, lieu: "LANEUVEVILLE-DEVANT-NANCY", niveau: "DEP" },
   { nageur: "luka", date: "2026-11-15", epreuve: "100 NL", temps: "1:21.67", points: 387, bassin: 25, lieu: "LANEUVEVILLE-DEVANT-NANCY", niveau: "DEP" },
   { nageur: "luka", date: "2026-11-15", epreuve: "50 Dos", temps: "41.41", points: 465, bassin: 25, lieu: "LANEUVEVILLE-DEVANT-NANCY", niveau: "DEP" },
+  { nageur: "luka", date: "2026-12-13", epreuve: "100 4 Nages", temps: "1:29.45", points: 428, bassin: 25, lieu: "PONT-A-MOUSSON", niveau: "DEP" },
+  { nageur: "luka", date: "2026-12-13", epreuve: "50 NL", temps: "36.16", points: 468, bassin: 25, lieu: "PONT-A-MOUSSON", niveau: "DEP" },
+  { nageur: "luka", date: "2026-12-13", epreuve: "50 Papillon", temps: "38.47", points: 464, bassin: 25, lieu: "PONT-A-MOUSSON", niveau: "DEP" },
 ];
